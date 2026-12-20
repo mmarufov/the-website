@@ -11,8 +11,8 @@ Brush a moth’s wing to play a few notes. Dive beneath the Faroe Shelf to answe
 Use Node.js 22.12+ and npm. Each site has its own lockfile, build and preview server. The artwork ships with the source. You can run either site on its own.
 
 ```sh
-git clone https://github.com/mmarufov/the-website.git
-cd the-website
+git clone https://github.com/mmarufov/molt-and-fathom.git
+cd molt-and-fathom
 ```
 
 **MOLT** runs from the repository root at [127.0.0.1:4173](http://127.0.0.1:4173/).
