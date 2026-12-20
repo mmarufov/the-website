@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#efede7" />
+    <meta
+      name="description"
+      content="A living collection of imaginary moths. Brush their wings, pull them into flight and play your gestures back as music."
+    />
+    <link rel="icon" href="./molt.svg" />
+    <title>MOLT · A living collection</title>
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <div id="paper"></div>
+    <main>
+      <canvas
+        id="stage"
+        tabindex="0"
+        aria-label="Interactive specimen. Drag, hold or press Space to scatter. Arrow keys change species. Plus and minus zoom."
+      ></canvas>
+      <div id="loading" role="status"><img src="./molt.svg" alt="" width="52" /><span>Unfolding</span></div>
+      <header class="edge">
+        <button id="home" title="Return home" aria-label="Molt home">
+          <img src="./molt.svg" width="44" alt="" />MOLT
+        </button>
+        <div class="actions">
+          <button id="sound" aria-pressed="false">
+            <span class="wave" aria-hidden="true"
+              ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span
+            ><span id="soundLabel">Sound off</span>
+          </button>
+          <span class="divider"></span>
+          <button id="menu" aria-haspopup="dialog">
+            Menu<svg viewBox="0 0 28 20"><path d="M1 6H27M1 14H27" /></svg>
+          </button>
+        </div>
+      </header>
+      <nav id="species" aria-label="Specimens"></nav>
+      <div id="tools">
+        <button id="plus" class="tool" aria-label="Zoom in" title="Zoom in (+)">
+          <svg viewBox="0 0 24 24"><path d="M12 4V20M4 12H20" /></svg>
+        </button>
+        <div id="ruler"><div id="needle"></div></div>
+        <button id="minus" class="tool" aria-label="Zoom out" title="Zoom out (-)">
+          <svg viewBox="0 0 24 24"><path d="M4 12H20" /></svg>
+        </button>
+      </div>
+      <footer class="edge">
+        <div class="caption" aria-live="polite">
+          <div class="plate">
+            Specimen <span id="number">01</span><span class="slash">/</span><span id="total">04</span>
+          </div>
+          <h1 id="name"></h1>
+        </div>
+        <div id="hint">
+          <svg viewBox="0 0 36 24" aria-hidden="true">
+            <path d="M11 12H2m4-4-4 4 4 4m19-4h9m-4-4 4 4-4 4" />
+            <rect x="12" y="2" width="12" height="20" rx="6" />
+            <path d="M18 6v4" /></svg
+          ><span>Drag to scatter</span>
+        </div>
+        <div class="arrows">
+          <button id="prev" aria-label="Previous specimen" title="Previous (←)">
+            <svg viewBox="0 0 32 32"><path d="M3 16h26M14 5 3 16l11 11" /></svg>
+          </button>
+          <button id="next" aria-label="Next specimen" title="Next (→)">
+            <svg viewBox="0 0 32 32"><path d="M3 16h26M18 5l11 11-11 11" /></svg>
+          </button>
+        </div>
+      </footer>
+      <button id="back" hidden>− &nbsp; Pull back</button>
+      <div id="reticle" hidden></div>
+      <button hidden id="echo" aria-pressed="false">
+        <svg viewBox="0 0 24 24">
+          <path d="M3 12a9 9 0 1 0 3-6M2 3v6h6" />
+          <path fill="currentColor" stroke="none" d="M10 8v8l6-4Z" /></svg
+        ><span>Play echo</span>
+      </button>
+      <div id="toast" role="status"></div>
+    </main>
+    <dialog aria-labelledby="title">
+      <div class="dialogTop">
+        <h2 id="title">Field guide</h2>
+        <button id="close" aria-label="Close menu" autofocus>
+          <svg viewBox="0 0 24 24"><path d="M3 3 21 21M21 3 3 21" /></svg>
+        </button>
+      </div>
+      <div id="inside">
+        <p id="note"></p>
+        <section id="collection" aria-label="Collection"></section>
+        <div class="row">
+          <label for="volume">Sound level</label
+          ><input id="volume" type="range" min="0" max="100" value="70" />
+        </div>
+        <div class="row">
+          <label for="quality">Detail</label
+          ><select id="quality">
+            <option>Auto</option>
+            <option>Fine</option>
+            <option>Eco</option>
+          </select>
+        </div>
+        <div class="row">
+          <label for="motion">Motion</label
+          ><select id="motion">
+            <option>System</option>
+            <option>Reduced</option>
+            <option>Full</option>
+          </select>
+        </div>
+        <button class="row" id="night" aria-pressed="false">Darkroom<span>Off</span></button>
+        <button class="row" id="stain" aria-pressed="false">Paint with light<span>Off</span></button>
+        <button class="row" id="capture">Save a print<span>PNG ↗</span></button>
+        <button class="row" id="share" hidden>Copy echo link<span>URL ↗</span></button>
+        <input id="shareUrl" aria-label="Echo address" hidden readonly />
+        <button class="row" id="reset">Reset view &amp; echo<span>↺</span></button>
+        <details>
+          <summary>How to play</summary>
+          <p>
+            Drag a wing or press Space to scatter its scales. Hold to gather a larger flock. Tap a specimen to
+            change it or use ← and →. Scroll, pinch or use + and − to look closer. Press 0 to pull back.
+          </p>
+          <p>
+            Each drag leaves a six-second echo. Press E to loop it. Copy its link in the guide to replay your
+            gesture in another browser. Turn on sound with S. Switch on paint to leave a trace of color. Press
+            P to save a print, D for the darkroom and M for this guide.
+          </p>
+          <p id="clue">Listen closely to all four specimens. Then rest a finger on the heart.</p>
+        </details>
+        <small>MOLT &nbsp; / &nbsp; Imaginary Lepidoptera</small>
+      </div>
+    </dialog>
+    <noscript
+      >This collection needs JavaScript to move. <a href="./prints/0.webp">View the first print</a></noscript
+    >
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

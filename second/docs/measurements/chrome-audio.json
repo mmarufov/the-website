@@ -1,0 +1,710 @@
+{
+  "smoke": false,
+  "dateUtc": "2026-12-17T00:11:04.171Z",
+  "url": "http://127.0.0.1:4174/",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "dpr": 2,
+  "cycles": 1,
+  "sound": true,
+  "engine": "Chrome headless",
+  "blankRafFps": 30.003000300030003,
+  "lifecycleEngine": "Chrome headless",
+  "browserVersion": "159.0.8154.60",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+  "cold": {
+    "responseStartMs": 3.0999999940395355,
+    "loadMs": 28.5,
+    "firstContentfulPaintMs": 60,
+    "firstDrawMs": 331,
+    "firstFrameMs": 385,
+    "interactiveMs": 26.19999999552965,
+    "transferBytes": 308660,
+    "resources": 12,
+    "zeroTransferResources": 0,
+    "longTasks": [
+      {
+        "t": 40.19999999552965,
+        "duration": 345
+      }
+    ],
+    "shaderCalls": {
+      "compileShader": {
+        "samples": 32,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "linkProgram": {
+        "samples": 16,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "getProgramInfoLog": {
+        "samples": 14,
+        "mean": 3.19,
+        "p50": 2,
+        "p95": 10.1,
+        "p99": 10.1,
+        "max": 10.1
+      },
+      "getShaderInfoLog": {
+        "samples": 28,
+        "mean": 0.07,
+        "p50": 0.1,
+        "p95": 0.1,
+        "p99": 0.2,
+        "max": 0.2
+      }
+    }
+  },
+  "warm": {
+    "responseStartMs": 1.3999999985098839,
+    "loadMs": 11,
+    "firstContentfulPaintMs": 20,
+    "firstDrawMs": 254.60000000149012,
+    "firstFrameMs": 293,
+    "interactiveMs": 10.300000004470348,
+    "transferBytes": 3900,
+    "resources": 12,
+    "zeroTransferResources": 0,
+    "longTasks": [
+      {
+        "t": 21.80000000447035,
+        "duration": 271
+      }
+    ],
+    "shaderCalls": {
+      "compileShader": {
+        "samples": 32,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "linkProgram": {
+        "samples": 16,
+        "mean": 0.01,
+        "p50": 0,
+        "p95": 0.1,
+        "p99": 0.1,
+        "max": 0.1
+      },
+      "getProgramInfoLog": {
+        "samples": 14,
+        "mean": 2.26,
+        "p50": 1.5,
+        "p95": 7.2,
+        "p99": 7.2,
+        "max": 7.2
+      },
+      "getShaderInfoLog": {
+        "samples": 28,
+        "mean": 0.06,
+        "p50": 0,
+        "p95": 0.2,
+        "p99": 0.2,
+        "max": 0.2
+      }
+    }
+  },
+  "phases": {
+    "idle": {
+      "durationMs": 8005.86,
+      "attempts": 0,
+      "rendererProcessCpuMs": 2643.17,
+      "mainThreadCpuMs": 582.93,
+      "taskWallMs": 569.97,
+      "scriptWallMs": 266.24,
+      "mainThreadCpuPercent": 7.28,
+      "startMs": 1708.6000000014901,
+      "rafMs": {
+        "samples": 240,
+        "mean": 33.33,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 33.5
+      },
+      "renderCallbackMs": {
+        "samples": 241,
+        "mean": 1.04,
+        "p50": 1,
+        "p95": 1.3,
+        "p99": 2.1,
+        "max": 3.1
+      },
+      "gpuMs": {
+        "samples": 8,
+        "mean": 2.78,
+        "p50": 2.77,
+        "p95": 2.81,
+        "p99": 2.81,
+        "max": 2.81
+      },
+      "drawCalls": {
+        "samples": 241,
+        "mean": 29,
+        "p50": 29,
+        "p95": 29,
+        "p99": 29,
+        "max": 29
+      },
+      "canvasScale": [
+        {
+          "t": 1710.8999999985099,
+          "value": 1.48
+        }
+      ],
+      "rafFps": 30,
+      "renderCallbacksPerSecond": 30.1,
+      "framesOver20ms": 240,
+      "framesOver34ms": 0,
+      "framesOver50ms": 0
+    },
+    "drag": {
+      "durationMs": 10019.91,
+      "attempts": 10,
+      "rendererProcessCpuMs": 3635.93,
+      "mainThreadCpuMs": 895.65,
+      "taskWallMs": 900.48,
+      "scriptWallMs": 348.87,
+      "mainThreadCpuPercent": 8.94,
+      "startMs": 9719.30000000447,
+      "rafMs": {
+        "samples": 299,
+        "mean": 33.33,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 33.5
+      },
+      "renderCallbackMs": {
+        "samples": 300,
+        "mean": 1,
+        "p50": 1,
+        "p95": 1.2,
+        "p99": 1.6,
+        "max": 3.7
+      },
+      "gpuMs": {
+        "samples": 10,
+        "mean": 2.8,
+        "p50": 2.81,
+        "p95": 2.82,
+        "p99": 2.82,
+        "max": 2.82
+      },
+      "drawCalls": {
+        "samples": 300,
+        "mean": 29,
+        "p50": 29,
+        "p95": 29,
+        "p99": 29,
+        "max": 29
+      },
+      "canvasScale": [
+        {
+          "t": 9745.80000000447,
+          "value": 1.48
+        }
+      ],
+      "rafFps": 30,
+      "renderCallbacksPerSecond": 29.94,
+      "framesOver20ms": 299,
+      "framesOver34ms": 0,
+      "framesOver50ms": 0
+    },
+    "navigation": {
+      "durationMs": 19252.37,
+      "attempts": 5,
+      "rendererProcessCpuMs": 7248.87,
+      "mainThreadCpuMs": 1740.51,
+      "taskWallMs": 1700.09,
+      "scriptWallMs": 668.71,
+      "mainThreadCpuPercent": 9.04,
+      "startMs": 19743.10000000149,
+      "rafMs": {
+        "samples": 577,
+        "mean": 33.33,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 33.5
+      },
+      "renderCallbackMs": {
+        "samples": 578,
+        "mean": 1.07,
+        "p50": 1,
+        "p95": 1.6,
+        "p99": 4.1,
+        "max": 14.9
+      },
+      "gpuMs": {
+        "samples": 19,
+        "mean": 3.35,
+        "p50": 3.21,
+        "p95": 4.56,
+        "p99": 4.56,
+        "max": 4.56
+      },
+      "drawCalls": {
+        "samples": 578,
+        "mean": 30.28,
+        "p50": 29,
+        "p95": 40,
+        "p99": 41,
+        "max": 41
+      },
+      "canvasScale": [
+        {
+          "t": 19746.10000000149,
+          "value": 1.48
+        }
+      ],
+      "rafFps": 30,
+      "renderCallbacksPerSecond": 30.02,
+      "framesOver20ms": 577,
+      "framesOver34ms": 0,
+      "framesOver50ms": 0
+    }
+  },
+  "routes": [
+    {
+      "chapter": 1,
+      "path": "/kelp/",
+      "settledAfterMs": 2471.22
+    },
+    {
+      "chapter": 2,
+      "path": "/choir/",
+      "settledAfterMs": 2463.53
+    },
+    {
+      "chapter": 3,
+      "path": "/nereid/",
+      "settledAfterMs": 2459.64
+    },
+    {
+      "chapter": 4,
+      "path": "/reply/",
+      "settledAfterMs": 2454.3
+    },
+    {
+      "chapter": 5,
+      "path": "/surface/",
+      "settledAfterMs": 2453.34
+    }
+  ],
+  "samples": [
+    {
+      "label": "baseline after GC",
+      "t": 1706.8000000044703,
+      "path": "/",
+      "chapter": "0",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 161,
+      "draws": 1189,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 32.96,
+      "nodes": 342,
+      "listeners": 74,
+      "arrayBuffers": 196,
+      "audioStats": {
+        "currentTime": 0.037333333333333336,
+        "renderCapacity": 0.043974550898203596,
+        "callbackIntervalMean": 0.005488207523777392,
+        "callbackIntervalVariance": 0.000004629125526522858
+      }
+    },
+    {
+      "label": "idle end",
+      "t": 9717.80000000447,
+      "path": "/",
+      "chapter": "0",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 161,
+      "draws": 8178,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 33.42,
+      "nodes": 583,
+      "listeners": 74,
+      "arrayBuffers": 196,
+      "audioStats": {
+        "currentTime": 8.048,
+        "renderCapacity": 0.26605332331956444,
+        "callbackIntervalMean": 0.005333326564286542,
+        "callbackIntervalVariance": 1.6368629106413588e-9
+      }
+    },
+    {
+      "label": "drag end",
+      "t": 19741.39999999851,
+      "path": "/",
+      "chapter": "0",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 161,
+      "draws": 16878,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 33.7,
+      "nodes": 883,
+      "listeners": 1194,
+      "arrayBuffers": 196,
+      "audioStats": {
+        "currentTime": 18.069333333333333,
+        "renderCapacity": 0.23550451807228914,
+        "callbackIntervalMean": 0.005333318194440814,
+        "callbackIntervalVariance": 1.5254083822607738e-10
+      }
+    },
+    {
+      "label": "chapter 1",
+      "t": 22846.80000000447,
+      "path": "/kelp/",
+      "chapter": "1",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 162,
+      "draws": 19765,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 34.47,
+      "nodes": 1004,
+      "listeners": 1194,
+      "arrayBuffers": 196,
+      "audioStats": {
+        "currentTime": 21.176,
+        "renderCapacity": 0.16249533059394844,
+        "callbackIntervalMean": 0.005333387366999844,
+        "callbackIntervalVariance": 2.491434609041339e-10
+      }
+    },
+    {
+      "label": "chapter 2",
+      "t": 25951.20000000298,
+      "path": "/choir/",
+      "chapter": "2",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 162,
+      "draws": 22550,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 35.15,
+      "nodes": 457,
+      "listeners": 74,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 24.28,
+        "renderCapacity": 0.3830546684200639,
+        "callbackIntervalMean": 0.0053332403686392315,
+        "callbackIntervalVariance": 1.6700255157000569e-10
+      }
+    },
+    {
+      "label": "chapter 3",
+      "t": 29057,
+      "path": "/nereid/",
+      "chapter": "3",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 161,
+      "draws": 25963,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 35.38,
+      "nodes": 573,
+      "listeners": 74,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 27.386666666666667,
+        "renderCapacity": 0.2867041198501873,
+        "callbackIntervalMean": 0.005333341052357936,
+        "callbackIntervalVariance": 2.2397178483171933e-10
+      }
+    },
+    {
+      "label": "chapter 4",
+      "t": 32161.20000000298,
+      "path": "/reply/",
+      "chapter": "4",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 162,
+      "draws": 28772,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 35.27,
+      "nodes": 693,
+      "listeners": 75,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 30.490666666666666,
+        "renderCapacity": 0.179439599183522,
+        "callbackIntervalMean": 0.005333475161757998,
+        "callbackIntervalVariance": 1.5258768781294615e-10
+      }
+    },
+    {
+      "label": "answer",
+      "t": 35888.60000000149,
+      "path": "/reply/",
+      "chapter": "4",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 162,
+      "draws": 31684,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 34.68,
+      "nodes": 823,
+      "listeners": 75,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 34.218666666666664,
+        "renderCapacity": 0.17704609595484477,
+        "callbackIntervalMean": 0.005333294634802383,
+        "callbackIntervalVariance": 1.0945002495862025e-10
+      }
+    },
+    {
+      "label": "chapter 5",
+      "t": 38993.89999999851,
+      "path": "/surface/",
+      "chapter": "5",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 164,
+      "draws": 34379,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 34.21,
+      "nodes": 408,
+      "listeners": 76,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 37.32266666666667,
+        "renderCapacity": 0.16491359879789633,
+        "callbackIntervalMean": 0.005333371079717239,
+        "callbackIntervalVariance": 2.4071253151919416e-10
+      }
+    },
+    {
+      "label": "navigation end",
+      "t": 38996.80000000447,
+      "path": "/surface/",
+      "chapter": "5",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 164,
+      "draws": 34379,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 34.21,
+      "nodes": 408,
+      "listeners": 76,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 37.328,
+        "renderCapacity": 0.18879940063682338,
+        "callbackIntervalMean": 0.0053334010207117906,
+        "callbackIntervalVariance": 2.3959978774851077e-10
+      }
+    },
+    {
+      "label": "settled after GC",
+      "t": 39719,
+      "path": "/surface/",
+      "chapter": "5",
+      "mode": "webgl",
+      "visibility": "visible",
+      "elements": 164,
+      "draws": 35039,
+      "canvas": [
+        2135,
+        1335
+      ],
+      "heapMiB": 33.68,
+      "nodes": 356,
+      "listeners": 76,
+      "arrayBuffers": 200,
+      "audioStats": {
+        "currentTime": 38.048,
+        "renderCapacity": 0.12511723879197148,
+        "callbackIntervalMean": 0.00533332816129848,
+        "callbackIntervalVariance": 1.907125920101411e-10
+      }
+    }
+  ],
+  "visibility": [
+    {
+      "t": 5.600000001490116,
+      "state": "visible"
+    }
+  ],
+  "warmDocumentLongTasks": [
+    {
+      "t": 21.80000000447035,
+      "duration": 271
+    },
+    {
+      "t": 1483.2000000029802,
+      "duration": 176
+    }
+  ],
+  "eventToDrawCallbackEndMs": {
+    "pointermove": {
+      "samples": 296,
+      "mean": 29.74,
+      "p50": 30.2,
+      "p95": 32.1,
+      "p99": 33,
+      "max": 33.5
+    },
+    "pointerdown": {
+      "samples": 16,
+      "mean": 31.85,
+      "p50": 32.4,
+      "p95": 34.1,
+      "p99": 34.1,
+      "max": 34.1
+    },
+    "pointerup": {
+      "samples": 16,
+      "mean": 30.34,
+      "p50": 30.3,
+      "p95": 32,
+      "p99": 32,
+      "max": 32
+    }
+  },
+  "eventTimingAtLeast16ms": {
+    "pointerdown": {
+      "samples": 17,
+      "mean": 74.35,
+      "p50": 64,
+      "p95": 216,
+      "p99": 216,
+      "max": 216
+    },
+    "pointerup": {
+      "samples": 17,
+      "mean": 74.35,
+      "p50": 64,
+      "p95": 216,
+      "p99": 216,
+      "max": 216
+    },
+    "click": {
+      "samples": 17,
+      "mean": 74.35,
+      "p50": 64,
+      "p95": 216,
+      "p99": 216,
+      "max": 216
+    }
+  },
+  "timerExtension": true,
+  "gpuDisjointCount": 0,
+  "gpuZeroResults": 0,
+  "recovery": {
+    "supported": true,
+    "passed": true,
+    "before": {
+      "mode": "still",
+      "draws": 35039,
+      "t": 40155.10000000149
+    },
+    "after": {
+      "mode": "webgl",
+      "t": 40321.60000000149,
+      "draws": 35099,
+      "events": [
+        {
+          "event": "lost",
+          "t": 39730.80000000447,
+          "draws": 35039
+        },
+        {
+          "event": "restored",
+          "t": 40163.70000000298,
+          "draws": 35039
+        }
+      ]
+    },
+    "restoredWithinMs": 166.5,
+    "drawsAfterSignal": 330
+  },
+  "lifecycle": {
+    "passed": true,
+    "events": [
+      {
+        "state": "hidden",
+        "t": 1232.8000000044703,
+        "draws": 812
+      },
+      {
+        "state": "freeze",
+        "t": 1544.2000000029802,
+        "draws": 812
+      },
+      {
+        "state": "resume",
+        "t": 2500.2000000029802,
+        "draws": 812
+      },
+      {
+        "state": "visible",
+        "t": 2503.8000000044703,
+        "draws": 812
+      }
+    ],
+    "drawsWhileFrozen": 0,
+    "drawsAfterResume": 696
+  },
+  "errors": [],
+  "warnings": [],
+  "notes": [
+    "Fresh browser profile then same-context navigation via about:blank. OS and GPU caches uncontrolled.",
+    "The site marks scene-ready and controls-ready. Shader calls measure JS blocking only. GPU queries sample GL work inside every thirtieth RAF draw callback.",
+    "FPS counts RAF intervals. Draw callback rate counts callbacks issuing GL draws. These do not measure physical presentation.",
+    "Input latency runs from a synthetic event timestamp through the first subsequent GL draw callback. Event Timing durations are thresholded by Chrome.",
+    "CDP CPU counters describe the renderer and main thread. The JS heap includes probe data. Collection runs outside the three phases.",
+    "Forward passes use Next and send a signal in chapter five. Reverse passes use browser Back. Route times end at the URL and settled chapter marker.",
+    "Canvas scale is backing width divided by CSS viewport width. A separate headless Chrome process checks tab visibility."
+  ]
+}

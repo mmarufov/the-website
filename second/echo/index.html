@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>A signal for you · Fathom</title>
+<meta name="description" content="Send your own knock into the water and listen to what comes back.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#021821">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="echo">
+<header><a href="/" data-page="0" class="brand" aria-label="Fathom home"><svg width="43" height="32" aria-hidden="true" viewBox="0 0 43 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.8"><path d="M1.5 18H7L11 10l7 18L24 4l6 19 4-5h7"/></g></svg><span>FATHOM</span></a><div class="heads"><button id="sound" aria-label="Sound" aria-pressed="false"><span class="bars"><i style="--k:0;--h:4px"></i><i style="--k:1;--h:8px"></i><i style="--k:2;--h:13px"></i><i style="--k:3;--h:4px"></i><i style="--k:4;--h:11px"></i><i style="--k:5;--h:18px"></i><i style="--k:6;--h:9px"></i><i style="--k:7;--h:5px"></i><i style="--k:8;--h:15px"></i><i style="--k:9;--h:8px"></i><i style="--k:10;--h:12px"></i><i style="--k:11;--h:7px"></i><i style="--k:12;--h:3px"></i></span><span>Sound <b>off</b></span></button><a id="resume" href="/surface/">Return ↗</a></div></header>
+<main>
+<div class="echoTitle"><div class="mono">After the dive &nbsp; / &nbsp; Hydrophone 07</div><h1>Your signal.</h1></div>
+<canvas id="trace" aria-hidden="true"></canvas>
+<div id="player">
+ <p role="status" id="cue">Tap a rhythm. Listen for an answer.</p>
+ <div id="tape" aria-hidden="true"></div>
+ <div id="controls"><button id="tap" class="decide primary">Knock <span>·</span></button><button class="decide" id="play" disabled>Replay</button><button class="decide" id="share" disabled>Copy link</button><button class="decide" id="clear" disabled>Clear</button></div>
+ <input id="address" readonly hidden aria-label="Signal link">
+</div>
+</main>
+<script type="module" src="/src/echo.js"></script>
+</body></html>

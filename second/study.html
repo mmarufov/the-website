@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Fathom · Print studio</title>
+    <link rel="icon" href="/mark.svg" />
+  </head>
+  <body style="margin: 0">
+    <canvas></canvas>
+    <script type="module">
+      import '@fontsource/anton/latin-400.css'
+      import { buildScene } from './src/scene'
+      window.stage = buildScene(document.querySelector('canvas'))
+      window.show = (p = 0, t = 3, age = -1, found = 1, options = {}) =>
+        stage.frame({ p, t, age, found, ...options })
+      stage.size(innerWidth, innerHeight, devicePixelRatio)
+      await document.fonts.ready
+      show()
+      window.ready = true
+    </script>
+  </body>
+</html>

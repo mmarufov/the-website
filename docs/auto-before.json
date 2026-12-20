@@ -1,0 +1,950 @@
+{
+  "fixture": false,
+  "dateUtc": "2026-12-16T23:34:18.584Z",
+  "url": "http://127.0.0.1:4173/?bench=1",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "dpr": 2,
+  "chromeHeadless": "159.0.8154.60",
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M5 Pro, Unspecified Version)",
+  "cold": {
+    "responseStartMs": 2.100000001490116,
+    "loadMs": 31.899999998509884,
+    "firstContentfulPaintMs": 60,
+    "firstFrameMs": 127.70000000298023,
+    "interactiveMs": 127.70000000298023,
+    "transferBytes": 1889845,
+    "resources": 14,
+    "zeroTransferResources": 0,
+    "longTasks": [
+      {
+        "t": 32.80000000447035,
+        "duration": 95
+      }
+    ],
+    "shaderCalls": {
+      "compileShader": {
+        "samples": 12,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "linkProgram": {
+        "samples": 6,
+        "mean": 0.02,
+        "p50": 0,
+        "p95": 0.1,
+        "p99": 0.1,
+        "max": 0.1
+      },
+      "getProgramInfoLog": {
+        "samples": 6,
+        "mean": 3.3,
+        "p50": 3.4,
+        "p95": 5.3,
+        "p99": 5.3,
+        "max": 5.3
+      },
+      "getShaderInfoLog": {
+        "samples": 12,
+        "mean": 0.04,
+        "p50": 0,
+        "p95": 0.1,
+        "p99": 0.1,
+        "max": 0.1
+      }
+    }
+  },
+  "warm": {
+    "responseStartMs": 1.4000000059604645,
+    "loadMs": 14.100000001490116,
+    "firstContentfulPaintMs": 24,
+    "firstFrameMs": 70.60000000149012,
+    "interactiveMs": 70.60000000149012,
+    "transferBytes": 4500,
+    "resources": 14,
+    "zeroTransferResources": 0,
+    "longTasks": [
+      {
+        "t": 15.5,
+        "duration": 55
+      }
+    ],
+    "shaderCalls": {
+      "compileShader": {
+        "samples": 12,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "linkProgram": {
+        "samples": 6,
+        "mean": 0,
+        "p50": 0,
+        "p95": 0,
+        "p99": 0,
+        "max": 0
+      },
+      "getProgramInfoLog": {
+        "samples": 6,
+        "mean": 2.38,
+        "p50": 2.5,
+        "p95": 3.8,
+        "p99": 3.8,
+        "max": 3.8
+      },
+      "getShaderInfoLog": {
+        "samples": 12,
+        "mean": 0.08,
+        "p50": 0.1,
+        "p95": 0.2,
+        "p99": 0.2,
+        "max": 0.2
+      }
+    }
+  },
+  "phases": {
+    "idle": {
+      "durationMs": 18007.69,
+      "attempts": 0,
+      "rendererProcessCpuMs": 936.23,
+      "mainThreadCpuMs": 505.72,
+      "taskWallMs": 518.84,
+      "scriptWallMs": 323.93,
+      "mainThreadCpuPercent": 2.81,
+      "startMs": 1099.5,
+      "rafMs": {
+        "samples": 540,
+        "mean": 33.33,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 33.5
+      },
+      "renderCallbackMs": {
+        "samples": 541,
+        "mean": 0.54,
+        "p50": 0.5,
+        "p95": 0.6,
+        "p99": 0.9,
+        "max": 13.9
+      },
+      "gpuMs": {
+        "samples": 18,
+        "mean": 5.7,
+        "p50": 3.37,
+        "p95": 26.25,
+        "p99": 26.25,
+        "max": 26.25
+      },
+      "rafFps": 30,
+      "renderCallbacksPerSecond": 30.04,
+      "framesOver20ms": 540,
+      "framesOver34ms": 0
+    },
+    "drag": {
+      "durationMs": 37130.43,
+      "attempts": 30,
+      "rendererProcessCpuMs": 3513.48,
+      "mainThreadCpuMs": 2309.17,
+      "taskWallMs": 2338.25,
+      "scriptWallMs": 682.97,
+      "mainThreadCpuPercent": 6.22,
+      "startMs": 19112.10000000149,
+      "rafMs": {
+        "samples": 1110,
+        "mean": 33.42,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 133.3
+      },
+      "renderCallbackMs": {
+        "samples": 1111,
+        "mean": 0.41,
+        "p50": 0.4,
+        "p95": 0.6,
+        "p99": 0.6,
+        "max": 0.6
+      },
+      "gpuMs": {
+        "samples": 37,
+        "mean": 4.5,
+        "p50": 3.72,
+        "p95": 8.32,
+        "p99": 8.63,
+        "max": 8.63
+      },
+      "rafFps": 29.92,
+      "renderCallbacksPerSecond": 29.92,
+      "framesOver20ms": 1110,
+      "framesOver34ms": 1
+    },
+    "navigation": {
+      "durationMs": 36006.6,
+      "attempts": 12,
+      "rendererProcessCpuMs": 2659.81,
+      "mainThreadCpuMs": 1422.39,
+      "taskWallMs": 1371.95,
+      "scriptWallMs": 497.86,
+      "mainThreadCpuPercent": 3.95,
+      "startMs": 56245.60000000149,
+      "rafMs": {
+        "samples": 1079,
+        "mean": 33.33,
+        "p50": 33.3,
+        "p95": 33.4,
+        "p99": 33.4,
+        "max": 33.5
+      },
+      "renderCallbackMs": {
+        "samples": 1080,
+        "mean": 0.41,
+        "p50": 0.4,
+        "p95": 0.6,
+        "p99": 0.7,
+        "max": 0.9
+      },
+      "gpuMs": {
+        "samples": 36,
+        "mean": 4.53,
+        "p50": 3.29,
+        "p95": 10.07,
+        "p99": 10.77,
+        "max": 10.77
+      },
+      "rafFps": 30,
+      "renderCallbacksPerSecond": 29.99,
+      "framesOver20ms": 1079,
+      "framesOver34ms": 0
+    }
+  },
+  "samples": [
+    {
+      "label": "baseline after GC",
+      "t": 1098.1000000014901,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 1.75,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          2520,
+          1575
+        ]
+      ],
+      "heapMiB": 3.32,
+      "nodes": 397,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "idle",
+      "t": 6132,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 3.79,
+      "nodes": 397,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "idle",
+      "t": 11116.30000000447,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.92,
+      "nodes": 397,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "idle",
+      "t": 16108.10000000149,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 3.73,
+      "nodes": 397,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "idle end",
+      "t": 19110.70000000298,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.31,
+      "nodes": 397,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 24178.40000000596,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.24,
+      "nodes": 417,
+      "listeners": 640,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 30345.90000000596,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.09,
+      "nodes": 400,
+      "listeners": 160,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 35277.5,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.31,
+      "nodes": 420,
+      "listeners": 736,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 40210.80000000447,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.38,
+      "nodes": 440,
+      "listeners": 1312,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 45139.70000000298,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 5.05,
+      "nodes": 460,
+      "listeners": 1888,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 50076.60000000149,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 5.05,
+      "nodes": 480,
+      "listeners": 2464,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag",
+      "t": 55009.90000000596,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.99,
+      "nodes": 500,
+      "listeners": 3040,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "drag end",
+      "t": 56244.10000000149,
+      "hash": "",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 8,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 5.35,
+      "nodes": 505,
+      "listeners": 3184,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 61272.80000000447,
+      "hash": "#moonveil",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 995046,
+        "geometries": 7,
+        "textures": 12,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 112184
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.12,
+      "nodes": 437,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 66248.40000000596,
+      "hash": "#emberwing",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 946134,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 106070
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.37,
+      "nodes": 488,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 71257.20000000298,
+      "hash": "#blue-hour",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 995046,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 112184
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.63,
+      "nodes": 513,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 76259.30000000447,
+      "hash": "#rose-ash",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 946134,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 106070
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.81,
+      "nodes": 563,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 81271.90000000596,
+      "hash": "#blue-hour",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 995046,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 112184
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.84,
+      "nodes": 614,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 86263.40000000596,
+      "hash": "#moonveil",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 745078,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 80938
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.86,
+      "nodes": 639,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation",
+      "t": 91247.60000000149,
+      "hash": "#emberwing",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 946134,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 106070
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.87,
+      "nodes": 690,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "navigation end",
+      "t": 92255.30000000447,
+      "hash": "#emberwing",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 4.29,
+      "nodes": 690,
+      "listeners": 64,
+      "arrayBuffers": 40
+    },
+    {
+      "label": "settled after GC",
+      "t": 93075.60000000149,
+      "hash": "#emberwing",
+      "visibility": "visible",
+      "elements": 166,
+      "stats": {
+        "calls": 11,
+        "triangles": 845510,
+        "geometries": 7,
+        "textures": 14,
+        "programs": 6,
+        "scale": 0.85,
+        "quality": "Auto",
+        "scales": 93492
+      },
+      "canvases": [
+        [
+          1224,
+          765
+        ]
+      ],
+      "heapMiB": 3.97,
+      "nodes": 398,
+      "listeners": 64,
+      "arrayBuffers": 40
+    }
+  ],
+  "visibility": [
+    {
+      "t": 5.200000002980232,
+      "state": "visible"
+    }
+  ],
+  "warmDocumentLongTasks": [
+    {
+      "t": 15.5,
+      "duration": 55
+    }
+  ],
+  "eventToDrawCallbackEndMs": {
+    "pointermove": {
+      "samples": 1110,
+      "mean": 30.46,
+      "p50": 30.3,
+      "p95": 32.5,
+      "p99": 33.7,
+      "max": 140.1
+    },
+    "pointerdown": {
+      "samples": 30,
+      "mean": 33.7,
+      "p50": 32.4,
+      "p95": 35.9,
+      "p99": 65.4,
+      "max": 65.4
+    },
+    "pointerup": {
+      "samples": 30,
+      "mean": 31.17,
+      "p50": 31.2,
+      "p95": 33.1,
+      "p99": 34.7,
+      "max": 34.7
+    },
+    "keydown": {
+      "samples": 12,
+      "mean": 18.94,
+      "p50": 17,
+      "p95": 35.1,
+      "p99": 35.1,
+      "max": 35.1
+    }
+  },
+  "eventTimingAtLeast16ms": {
+    "pointerdown": {
+      "samples": 30,
+      "mean": 69.87,
+      "p50": 64,
+      "p95": 80,
+      "p99": 208,
+      "max": 208
+    },
+    "pointerup": {
+      "samples": 30,
+      "mean": 73.07,
+      "p50": 64,
+      "p95": 72,
+      "p99": 240,
+      "max": 240
+    },
+    "click": {
+      "samples": 30,
+      "mean": 73.07,
+      "p50": 64,
+      "p95": 72,
+      "p99": 240,
+      "max": 240
+    },
+    "keydown": {
+      "samples": 12,
+      "mean": 57.33,
+      "p50": 56,
+      "p95": 72,
+      "p99": 72,
+      "max": 72
+    },
+    "keyup": {
+      "samples": 12,
+      "mean": 52,
+      "p50": 48,
+      "p95": 64,
+      "p99": 64,
+      "max": 64
+    }
+  },
+  "timerExtension": true,
+  "gpuDisjointCount": 0,
+  "gpuZeroResults": 0,
+  "lifecycle": {
+    "passed": true,
+    "events": [
+      {
+        "state": "hidden",
+        "t": 1615.5999999940395,
+        "draws": 88
+      },
+      {
+        "state": "freeze",
+        "t": 1925.8999999985099,
+        "draws": 88
+      },
+      {
+        "state": "resume",
+        "t": 2881.89999999851,
+        "draws": 88
+      },
+      {
+        "state": "visible",
+        "t": 2886,
+        "draws": 88
+      }
+    ],
+    "drawsWhileFrozen": 0,
+    "drawsAfterResume": 264
+  },
+  "errors": [],
+  "notes": [
+    "Fresh browser profile then same-context navigation via about:blank. OS caches and GPU driver caches uncontrolled.",
+    "Start marks are app-defined. Shader calls measure JS blocking only. GPU time samples GL work inside every 30th RAF draw callback.",
+    "FPS counts RAF intervals. Draw callback rate counts callbacks issuing GL draws, which may differ from presented frames.",
+    "Input latency measures synthetic event timestamp to first following GL draw callback completion, excluding presentation. Event Timing entries are thresholded and rounded by Chrome.",
+    "CDP CPU counters are for the renderer process and main thread. V8 heap includes the probe buffers. GC runs outside the timed workloads."
+  ]
+}

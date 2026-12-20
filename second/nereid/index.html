@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The wreck · Fathom</title>
+<meta name="description" content="Her ship. The transmitter hangs by a single wire. I cut the power to my own radio. Three more knocks.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#021821">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-page="3">
+ <div id="loader" aria-label="Preparing the dive"><b></b><b></b><b></b></div>
+ <div id="stage" aria-hidden="true"><canvas id="ocean"></canvas><div id="still"></div><div id="ripple"></div></div>
+ <div id="shade"></div>
+ <header>
+ <a href="/" data-page="0" class="brand" aria-label="Fathom home"><svg width="43" height="32" aria-hidden="true" viewBox="0 0 43 32" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="2.8"><path d="M1.5 18H7L11 10l7 18L24 4l6 19 4-5h7"/></g></svg><span>FATHOM</span></a>
+ <div class="heads">
+ <button id="sound" aria-label="Sound" aria-pressed="false"><span class="bars"><i style="--k:0;--h:4px"></i><i style="--k:1;--h:8px"></i><i style="--k:2;--h:13px"></i><i style="--k:3;--h:4px"></i><i style="--k:4;--h:11px"></i><i style="--k:5;--h:18px"></i><i style="--k:6;--h:9px"></i><i style="--k:7;--h:5px"></i><i style="--k:8;--h:15px"></i><i style="--k:9;--h:8px"></i><i style="--k:10;--h:12px"></i><i style="--k:11;--h:7px"></i><i style="--k:12;--h:3px"></i></span><span>Sound <b>off</b></span></button>
+ <a href="/logbook/" id="log">Logbook</a>
+ <button id="menu" aria-haspopup="dialog">Chapters<span class="hamb"><i></i><i></i></span></button>
+ </div>
+ </header>
+ <aside aria-label="Chapter navigation">
+ <div class="gauge"><a data-page="0" aria-label="01. The signal" href="/"><span></span><b>The signal</b></a><a data-page="1" aria-label="02. The knock" href="/kelp/"><span></span><b>The knock</b></a><a data-page="2" aria-label="03. The choir" href="/choir/"><span></span><b>The choir</b></a><a data-page="3" aria-label="04. The wreck" href="/nereid/"><span></span><b>The wreck</b></a><a data-page="4" aria-label="05. The reply" href="/reply/"><span></span><b>The reply</b></a><a data-page="5" aria-label="06. The return" href="/surface/"><span></span><b>The return</b></a><u></u></div>
+ </aside>
+ <main id="copy" tabindex="-1">
+ <span class="kicker mono"><em>04</em><span>Eastern escarpment</span></span>
+ <h1>Nereid.</h1>
+ <p>Her ship. The transmitter hangs by a single wire. I cut the power to my own radio. Three more knocks.</p>
+ <span class="accessible" id="alt">The broken research vessel Nereid rests on a slope. Its mast and loose cables rise through the gloom.</span>
+ <div id="decisions"></div>
+ </main>
+ <div id="narration" class="accessible" aria-live="polite" aria-atomic="true"></div>
+ <div id="subtitle" role="status" aria-live="polite"></div>
+ <footer>
+ <div id="readout"><span class="dial"></span><span><strong>246</strong> <em>m</em></span><i></i><span class="label">Depth</span></div>
+ <a href="/reply/" id="next"><span><svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v17m-7-7 7 7 7-7"/></svg></span><b>Continue</b></a>
+ <button id="signal"><span class="tx"><b>Send signal</b><i></i><i></i><i></i></span><span class="ring"><svg width="44" height="44" aria-hidden="true" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><circle cx="22" cy="22" r="2.5" fill="currentColor"/><circle cx="22" cy="22" r="9" stroke-dasharray="27 2"/><circle cx="22" cy="22" r="15" opacity=".6"/><path d="m22 22 13-13"/></svg></span></button>
+ </footer>
+ <dialog id="index" aria-labelledby="heading">
+ <div class="panel">
+ <div class="paneltop"><span id="heading" class="mono">Chapters &nbsp; / &nbsp; 06</span><button id="close" aria-label="Close chapters">Close <svg width="24" height="24" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+ <div class="columns">
+ <nav><a href="/" data-page="0"><em>01</em><b>The signal</b><span>8 m</span></a><a href="/kelp/" data-page="1"><em>02</em><b>The knock</b><span>27 m</span></a><a href="/choir/" data-page="2"><em>03</em><b>The choir</b><span>132 m</span></a><a href="/nereid/" data-page="3"><em>04</em><b>The wreck</b><span>246 m</span></a><a href="/reply/" data-page="4"><em>05</em><b>The reply</b><span>318 m</span></a><a href="/surface/" data-page="5"><em>06</em><b>The return</b><span>12 m</span></a></nav>
+ <section><a class="book" href="/logbook/">Dive logbook ↗</a>
+ <p>Scroll or swipe to travel. Drag sideways to look around. Tap the water or press Space to send a signal. Hold still on the water or hold H to find a memory.</p>
+ <label>Sound level<input type="range" min="0" max="100" id="level" value="80"></label>
+ <label>Motion<select id="motion"><option value="auto">System</option><option value="full">Full</option><option value="reduce">Reduced</option></select></label>
+ <label>Detail<select id="detail"><option value="auto">Auto</option><option value="high">High</option><option value="low">Light</option></select></label>
+ </section></div></div>
+ </dialog>
+ <noscript><a href="/logbook/">Read the complete dive log</a></noscript>
+ <script type="module" src="/src/main.js"></script>
+</body></html>
