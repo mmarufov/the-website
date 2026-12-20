@@ -1,22 +1,29 @@
 # Fathom
 
-A deep-sea story in six chapters. There are also two independent pages, a pilot's illustrated logbook and a playable epilogue. This folder is a complete project with its own lockfile and build. Its sibling in the parent directory is a different website.
+A pilot recognizes a knock from her childhood at the bottom of the sea. Follow her dive, hold the water still to read a memory, then decide how to answer.
 
-[Open the local production preview](http://localhost:4174/)
+![Submersible 07 beneath a school of fish on the Faroe Shelf](docs/images/dive.jpg)
+
+Six chapters, an illustrated logbook and a playable epilogue. [MOLT](../README.md) runs independently at the repository root.
 
 ## Run
 
-Use a recent Node.js version compatible with Vite 8. Development and verification used Node 25.8.1 and npm 11.11.0. All release assets are already in the source tree.
+From the repository root, use Node.js 22.12+ and npm. All release assets are included.
 
 ```sh
+cd second
 npm ci
 npm run build
 npm run preview -- --host 127.0.0.1 --port 4174 --strictPort
 ```
 
-For live editing, run `npm run dev -- --host 127.0.0.1 --port 5174`. If the local production preview is already running, skip starting a second one on that port. Visit the page over HTTP. ES modules will fail when launched via a file URL.
+Open [the local preview](http://127.0.0.1:4174/). For live editing, run `npm run dev -- --host 127.0.0.1 --port 5174`. If the local production preview is already running, skip starting a second one on that port. Visit the page over HTTP. ES modules will fail when launched via a file URL.
 
 ## Play
+
+| Midwater drift | Eastern escarpment |
+| --- | --- |
+| ![A transmitted signal lights the bell and arms of a jellyfish](docs/images/pulse.jpg) | ![Holding the scene reveals a memory over a sonar view of the wreck](docs/images/memory.jpg) |
 
 - Scroll, swipe vertically, click the bottom arrow or press an arrow key to travel. Drag sideways to look around. Use the chapter index or the marks along the right edge to jump. Back and Forward work between chapters.
 - Press **S** or choose Sound for the score. Sound always starts off in a new document. The Chapters menu has volume, motion and detail controls. The browser stores these preferences locally when permitted.
@@ -46,7 +53,7 @@ The site is static. It requires no keys, database or remote runtime services. Ca
 
 ## Generate and verify
 
-Install Google Chrome, then run `npx playwright install chromium webkit` for automation. Print generation needs WebGL2. The film requires FFmpeg with libx264, AAC and ffprobe. Use an unoccupied local port 4188 for the automated suite and run timing passes separately from capture. The benchmark, film and gallery expect the production preview above.
+Install Google Chrome, then run `npx playwright install chromium webkit` for automation. Print generation needs WebGL2. The film requires FFmpeg with libx264, AAC and ffprobe. The browser suite uses port 4188. Finish the MOLT tests first. Run timing passes separately from capture. The benchmark, film and gallery expect the production preview above.
 
 | Command | Result |
 |---|---|
